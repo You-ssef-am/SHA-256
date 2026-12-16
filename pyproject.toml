@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Outil CLI simple pour calculer le hash SHA-256"
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = []
+dependencies = [pathlib,sys,struct]
 
 [project.scripts]
 sha256-tool = "sha256_tool:main" explique moi le code
