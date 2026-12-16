@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: sha256-tool
-Version: 0.1.0
-Summary: Interactive SHA-256 CLI hasher for text and files
-Requires-Python: >=3.8

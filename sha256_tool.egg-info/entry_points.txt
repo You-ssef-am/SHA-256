@@ -1,2 +1,0 @@
-[console_scripts]
-mon-sha256 = sha256_tool:main
