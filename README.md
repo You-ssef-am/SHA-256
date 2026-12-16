@@ -16,14 +16,26 @@ No `hashlib`, no third-party packages. Just the algorithm from [FIPS 180-4](http
 
 ## 🚀 Installation
 
+Requires **Python 3.9+**.
+
 ```bash
 git clone https://github.com/You-ssef-am/SHA-256.git
 cd SHA-256
+pip install .
 ```
 
-Requires **Python 3.8+**.
+The `mon-sha256` command now works from **any folder**:
 
-Don't want to install? Just run the script directly:
+```bash
+cd ~
+mon-sha256
+```
+
+If you change the code, run `pip install .` again. To uninstall: `pip uninstall sha256-tool`.
+
+**Command not found?** The folder where pip puts scripts is not in your `PATH`. pip prints a warning with that folder during installation (on Windows it usually ends in `Scripts`, on Linux it is often `~/.local/bin`). Add it to `PATH`, then open a new terminal.
+
+Don't want to install? Run the script from the project folder:
 
 ```bash
 python sha256_tool.py
@@ -44,7 +56,7 @@ Enter text to hash: abc
 SHA-256: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
 ```
 
-Hashing a file (quotes around the path are fine, handy for drag and drop):
+Hashing a file (a relative path starts from the folder you are in; quotes are fine, handy for drag and drop):
 
 ```
 Choose an option (1 or 2): 2
